@@ -1,0 +1,112 @@
+<!DOCTYPE html> 
+<html lang="tr"
+<head>
+    <meta charset="UTF-8">
+   <meta name="viewport"
+   content="width=device-width,
+   initial-scale=1.0">
+   <title>Sana Özel Paşamm🤍</title>
+   
+   <style>
+   body {
+    background-color:#560319;
+    color: whitesmoke;
+    font-family: cursive;
+    text-align: center;
+    padding-top: 100px;
+ }
+h1 {  
+    font-size: 35px;
+}
+button {
+    background-color:#808080;
+;   color:white;
+    border:none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 20px;
+    cursor: pointer;
+   
+
+   }
+
+.heart{
+    position: fixed;
+    bottom: 0;
+    font-size: 25px;
+    animation:ucus 5s linear infinite;
+    pointer-events:none;
+
+}
+@keyframes ucus{
+    0% {
+        transform: translateY(0);
+        opacity:1;
+    }
+    100% {
+        transform:translateY(-100vh);
+        opacity: 0;
+    }
+    }
+    #mektup {
+
+        opacity:0;
+        transform:translateY(30px) scale(0.8);
+        display: none;
+        background-color: white;
+        color:#560a24;
+        padding: 25px;
+        margin: 30px auto;
+        width:70%;
+        max-radius:20px;
+        box-shadaow: 0 0 20px pink;
+
+
+    }
+    #mektup.acildi {
+        animation:mektupAc 1s ease forwards;
+    }
+    @keyframes mektupAc {
+        from {
+            opacity:0;
+            transform:translateY(30px)  scale(0.8);
+        }
+        to {
+            opacity:1;
+            transform:translateY(0) scale(1);
+        }
+    }
+</style>
+</head>
+
+<body>
+    <h1>Seni çok seviyorum❤️</h1>
+    <button onclick="surpriz()">Bana bas❤️</button>
+
+    <h2 id="kalp"></h2>
+    <p id="mesaj"></p>
+    <div id="mektup">
+        <h2>Sevgilime❤️</h2>
+        <p>Hayatıma geldiğin için çok mutluyum.</p> <p> Seninle vakit geçirmeyi çok seviyorum ve bu anlar benim için çok özel.</p> <p>İyi ki varsın.</p> <p>Her zaman yanındayım.</p>
+        </div>
+    <script>
+        function surpriz() {
+            document.getElementById("mektup").style.display="block";
+            document.getElementById("mektup").classList.add("acildi");
+for (let i=0; i<40; i++) { 
+    let heart= document.createElement("div");
+    
+    heart.textContent="🤍";
+    heart.className= "heart"
+    heart.style.left=Math.random() * 100+ "vw"; 
+    heart.style.fontSize= Math.random()*30+15+ "px";
+    heart.style.animationDuration= Math.random()*5+3+"s";
+    document.body.appendChild(heart);
+}
+            document.getElementById("kalp").textContent="❤️❤️❤️";
+            document.getElementById("mesaj").textContent= "İyi ki varsın aşkımm❤️";
+            
+        }
+    </script>
+</body>
+</html>
